@@ -14,12 +14,19 @@ MAIN CONCEPTS
 
 The main concept of the project is a virtualized card game API, which gives the user/server ability to:
 Let the player decide what terms each card displays
+
 e.g. Ace of spades -> do a handstand
+
 Shuffle the deck
+
 Draw from the deck
+
 Reinsert a card to the deck
+
 Keep a card
+
 Support for multiple players (if there is time)
+
 
 Database will be responsible for containing the deck and updating it based on the requests.
 
