@@ -99,9 +99,9 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *The API gives the users ability to use a fully functioning deck of cards with rule-setting functionality. The deck has functionalities for shuffling, drawing, reinserting, setting rules and keeping a card. The rules can be set so that for example if the user draws a card with a rule that commands the user to do 10 jumping jacks, it will be displayed to the user. Database will be responsible for containing the deck and updating it based on the requests.
 
-![Diagram](https://imgur.com/WIgueZr)
-*
 
+*
+![Diagram](https://imgur.com/WIgueZr)
 ---
 
 ## API uses
