@@ -1,4 +1,4 @@
-![yes](https://imgur.com/a/tOZ9LFY)# Important information for Deadline 1
+# Important information for Deadline 1
 
 
 :bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** *(see course information at [Lovelace](http://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/))*
@@ -101,7 +101,7 @@ This section is important because it outlines the concepts that you will later i
 
 
 *
-[Diagram](https://imgur.com/WIgueZr)
+[Diagram](https://imgur.com/a/tOZ9LFY)
 ---
 
 ## API uses
