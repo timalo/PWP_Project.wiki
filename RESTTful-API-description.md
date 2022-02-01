@@ -101,7 +101,7 @@ This section is important because it outlines the concepts that you will later i
 
 
 *
-![](images/API_diagram.png)
+[[images/API_diagram.png]]
 ---
 
 ## API uses
