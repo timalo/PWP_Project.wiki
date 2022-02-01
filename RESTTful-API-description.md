@@ -115,7 +115,7 @@ Describe at least two clients or services that could use your Web API. You must 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: *A client could be a poker/blackjack game where the cards are drawn using this API or a game platform where the users can join different game lobbies and this API can be used to manage the decks and player hands etc.*
 
 
 
