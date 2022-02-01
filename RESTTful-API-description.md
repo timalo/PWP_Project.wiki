@@ -101,7 +101,7 @@ This section is important because it outlines the concepts that you will later i
 
 
 *
-![diagram](/images/image.png)
+![diagram]("Untitled diagram.drawio.png")
 ---
 
 ## API uses
