@@ -101,7 +101,7 @@ This section is important because it outlines the concepts that you will later i
 
 
 *
-[["https://github.com/timalo/PWP_Project/blob/main/Untitled%20Diagram.drawio.png"]]
+![](images/API_diagram.png)
 ---
 
 ## API uses
