@@ -138,7 +138,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 :pencil2: *Write your text here*
-
+We found an already existing API that acts as a deck of cards. It allows the user to create a new deck, draw cards from the deck and shuffle the deck. Custom decks with only chosen cards are also available. You can shuffle cards back to the deck if you want to.
+One example client using this API could be a simulated deck of cards.
 ---
 
 
