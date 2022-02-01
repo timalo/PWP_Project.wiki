@@ -101,7 +101,7 @@ This section is important because it outlines the concepts that you will later i
 
 
 *
-![](https://imgur.com/a/tOZ9LFY)
+![diagram](https://imgur.com/a/tOZ9LFY)
 ---
 
 ## API uses
