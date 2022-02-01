@@ -10,28 +10,15 @@
 </summary>
 
 <bloquote>
-MAIN CONCEPTS
+This chapter must provide a good overview of the Web API that your group is going to develop during the course, and some insight into the (imaginary) microservice architecture it will be a part of. You should not focus in implementation aspects such as database structure,  interfaces or the request/responses formats. We recommend that you look into existing APIs (see Related work below) before writing the description for your own API.
 
-The main concept of the project is a virtualized card game API, which gives the user/server ability to:
-Let the player decide what terms each card displays
-
-e.g. Ace of spades -> do a handstand
-
-Shuffle the deck
-
-Draw from the deck
-
-Reinsert a card to the deck
-
-Keep a card
-
-Support for multiple players (if there is time)
-
-
-Database will be responsible for containing the deck and updating it based on the requests.
-
-The API can be used anywhere where a deck of cards is needed, for example an online poker website.
-
+<h3>Chapter GOALS:</h3>
+<ol>
+<li>Understand what is an API</li>
+<li>Describe the project topic API</li>
+<li>Describe how the API would be used as part of a larger architecture</li>
+</ol>
+</bloquote>
 
 <h3>Chapter GOALS:</h3>
 <ol>
