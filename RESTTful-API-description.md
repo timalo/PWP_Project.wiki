@@ -68,7 +68,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: *This card game API allows the user to simulate a deck of cards and play with friends. Once a new deck is created it needs an id that allows us to store the state of the deck. Whenever the user draws a card (or performs other action) they also need to give the deck id in order to perform the action to the correct deck. Once a single deck has been abandoned for a long enough time, it can be discarded in order to avoid wasting memory resources. This API could be used by any application that requires functionality for a working deck of cards.*
 
 ---
 
