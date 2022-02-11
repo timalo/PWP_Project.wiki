@@ -90,7 +90,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 **PLAYER**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Integer|Positive number|ID of each player|Unique|Primary key|  
 |GAME|Relationship|Name of the game|Relationship to the game|Many-to-one|| 
 |GAME_ID|Integer|Positive number|ID of the game|Many-to-one|foreign key to game.id| 
@@ -99,7 +98,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 **DECK**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Integer|Positive number|ID of each deck|Unique|Primary key| 
 |CARD_ID|Relationship|List of the cards|Relationship to the cards|Many-to-one|| 
 |GAME|Relationship|Name of the game|Relationship to the game|One-to-one|Unique|
@@ -108,7 +106,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 **CARD**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Integer|Positive number|ID of each card|Unique|Primary key|  
 |VALUE|String|Not null|String describing the value of the card, can be anything that the user wants|Not null|| 
 |DECK|Relationship|Name of the deck|Relationship to the deck|Many-to-one|| 
