@@ -110,8 +110,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Integer|Positive number|ID of each card|Unique|Primary key|  
-||||||| 
-||||||| 
+|VALUE|String|Not null|String describing the value of the card, can be anything that the user wants|Not null|| 
+|DECK|Relationship|Name of the deck|Relationship to the deck|Many-to-one|| 
+|PLAYER|Relationship|Name of the player that has this card|Relationship to the player|Many-to-one|| 
+|PLAYER_ID|Integer|Positive number|ID of the player|Unique|Foreign key|
 
 ![Diagram](https://github.com/timalo/PWP_Project/raw/main/images/DL2_Diagram.jpg)
 
