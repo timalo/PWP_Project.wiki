@@ -83,15 +83,15 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|ID|Integer|Positive numbers|ID of each game|Unique|Primary key| 
-||||||| 
-||||||| 
+|ID|Integer|Positive number|ID of each game|Unique|Primary key| 
+|DECK_ID|Integer|Positive number|Refers to the deck id|Unique|| 
+|PLAYER_ID|Integer|Positive number|Back populates players||| 
 
 **PLAYER**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|ID|Integer|Positive numbers|ID of each player|Unique|Primary key|  
+|ID|Integer|Positive number|ID of each player|Unique|Primary key|  
 ||||||| 
 ||||||| 
 
@@ -99,7 +99,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|ID|Integer|Positive numbers|ID of each deck|Unique|Primary key| 
+|ID|Integer|Positive number|ID of each deck|Unique|Primary key| 
 ||||||| 
 ||||||| 
 
@@ -107,7 +107,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|ID|Integer|Positive numbers|ID of each card|Unique|Primary key|  
+|ID|Integer|Positive number|ID of each card|Unique|Primary key|  
 ||||||| 
 ||||||| 
 
