@@ -113,7 +113,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-![Diagram](https://github.com/timalo/PWP_Project/raw/main/images/DL2_Diagram.jpeg)
+![Diagram](https://github.com/timalo/PWP_Project/raw/main/images/DL2_Diagram.jpg)
 
 ---
 
