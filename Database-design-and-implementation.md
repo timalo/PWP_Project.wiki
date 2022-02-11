@@ -84,24 +84,26 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Integer|Positive number|ID of each game|Unique|Primary key| 
-|DECK_ID|Integer|Positive number|Refers to the deck id|Unique|| 
-|PLAYER_ID|Integer|Positive number|Back populates players||| 
+|DECK_ID|Relationship|Name of the deck|Refers to the deck|One-to-one|| 
+|PLAYER_ID|Relationship|Name of the players|Back populates players|Many-to-one|| 
 
 **PLAYER**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Integer|Positive number|ID of each player|Unique|Primary key|  
-||||||| 
-||||||| 
+|GAME|Relationship|Name of the game|Relationship to the game|Many-to-one|| 
+|GAME_ID|Integer|Positive number|ID of the game|Many-to-one|foreign key to game.id| 
+|CARD_ID|Relationship|Name of the cards|Relationship to the cards|Many-to-one||
 
 **DECK**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |ID|Integer|Positive number|ID of each deck|Unique|Primary key| 
-||||||| 
-||||||| 
+|CARD_ID|Relationship|List of the cards|Relationship to the cards|Many-to-one|| 
+|GAME|Relationship|Name of the game|Relationship to the game|One-to-one|Unique|
+|GAME_ID|Integer|Positive number|ID of the game|Unique|Foreign key|
 
 **CARD**
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
