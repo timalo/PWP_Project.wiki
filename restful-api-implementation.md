@@ -195,15 +195,13 @@ Write a short rationale of how URL converters are used, including your thoughts 
 </summary>
 <bloquote>
 Write a short description of your JSON schemas, including key decision making for choosing how to validate each field.
-
-JSON requests required by POST functions will trigger a ValidationError if a required field is missing from the JSON body.
-No other validation is performed. 
 </bloquote>
 </details>
 
 ---
 
-:pencil2: *Write your text here*
+JSON requests required by POST functions will trigger a ValidationError if a required field is missing from the JSON body.
+No other validation is performed. 
 
 ---
 
