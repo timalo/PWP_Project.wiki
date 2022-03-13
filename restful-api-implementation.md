@@ -56,9 +56,9 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|GameItem              |/api/games/<game:game>/|Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.                    |                      |             |
-|GameCollection        |/api/games/|                      |                      |             |
-|DeckItem              |/api/games/<game:game>/decks/<deck:deck>/|                      |                      |             |
+|GameItem              |/api/games/<game:game>/|Resource for a single game.|get, delete|Yes|
+|GameCollection        |/api/games/|Resource for handling the collection of GameItems|get, post|Yes|
+|DeckItem              |/api/games/<game:game>/decks/<deck:deck>/|Single deck item.|get, delete|Yes|
 |DeckCollection|       |/api/games/<game:game>/decks/|                      |             |
 |CardItem              |/api/decks/<deck:deck>/cards/<card:card>/              |                      |                      |             |
 |CardCollection|       |/api/decks/<deck:deck>/cards/|                      |             |
