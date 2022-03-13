@@ -147,20 +147,18 @@ In this section it is your responsibility that your API handles requests correct
 </summary>
 
 <bloquote>
-
-**Addressability** – There is a URL for each resource and thus they are easily accessible
-
-**Uniform interface** – The resources are able to be identified using URI standard
-
-**Statelessness** – every request that the user/client sends to the server contain all the necessary information to complete the request. The server does not take advantage of any previously stored context information, it only handles the database. There is no session or history.
-
+Explain briefly how your API meets REST principles. Focus specially in these three principles: Addressability, Uniform interface, and Statelessness. Provide examples (e.g. how does each HTTP method work in your API). Note that Connectedness will be addressed in Deadline 4. 
 </bloquote>
 
 </details>
 
 ---
 
-:pencil2: *Write your text here*
+**Addressability** – There is a URL for each resource and thus they are easily accessible
+
+**Uniform interface** – The resources are able to be identified using URI standard
+
+**Statelessness** – every request that the user/client sends to the server contain all the necessary information to complete the request. The server does not take advantage of any previously stored context information, it only handles the database. There is no session or history.
 
 ---
 
