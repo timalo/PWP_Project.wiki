@@ -56,7 +56,13 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
+|GameItem              |/api/games/<game:game>/    |                      |                      |             |
+|GameCollection        |              |                      |                      |             |
+|DeckItem       |              |                      |                      |             |
+|DeckCollection|              |                      |                      |             |
+|CardItem       |              |                      |                      |             |
+|CardCollection|              |                      |                      |             |
+|CardHandler       |              |                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
 
 ---
