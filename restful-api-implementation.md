@@ -187,7 +187,8 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+Converters are used to refer to games, decks and cards with their ID, instead of value or name. 
+This allows for several games or decks with a same name.
 
 ---
 
