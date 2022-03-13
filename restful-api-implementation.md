@@ -56,13 +56,13 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|GameItem              |/api/games/<game:game>/    |                      |                      |             |
-|GameCollection        |              |                      |                      |             |
-|DeckItem       |              |                      |                      |             |
-|DeckCollection|              |                      |                      |             |
-|CardItem       |              |                      |                      |             |
-|CardCollection|              |                      |                      |             |
-|CardHandler       |              |                      |                      |             |
+|GameItem              |/api/games/<game:game>/|Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.                    |                      |             |
+|GameCollection        |/api/games/|                      |                      |             |
+|DeckItem              |/api/games/<game:game>/decks/<deck:deck>/|                      |                      |             |
+|DeckCollection|       |/api/games/<game:game>/decks/|                      |             |
+|CardItem              |/api/decks/<deck:deck>/cards/<card:card>/              |                      |                      |             |
+|CardCollection|       |/api/decks/<deck:deck>/cards/|                      |             |
+|CardHandler           |/api/decks/<deck:deck>/cards/<card:card>/handler/|                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
 
 ---
