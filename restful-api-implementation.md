@@ -56,14 +56,13 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|GameItem              |/api/games/<game:game>/|Resource for a single game.|get, delete|Yes|
-|GameCollection        |/api/games/|Resource for handling the collection of GameItems|get, post|Yes|
-|DeckItem              |/api/games/<game:game>/decks/<deck:deck>/|Single deck item.|get, delete|Yes|
-|DeckCollection|       |/api/games/<game:game>/decks/|                      |             |
-|CardItem              |/api/decks/<deck:deck>/cards/<card:card>/              |                      |                      |             |
-|CardCollection|       |/api/decks/<deck:deck>/cards/|                      |             |
-|CardHandler           |/api/decks/<deck:deck>/cards/<card:card>/handler/|                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|GameItem              |/api/games/<game:game>/|Resource for a single game.|GET, DELETE|Yes|
+|GameCollection        |/api/games/|Resource for handling the collection of GameItems|GET, POST|Yes|
+|DeckItem              |/api/games/<game:game>/decks/<deck:deck>/|Single deck item.|GET, DELETE|Yes|
+|DeckCollection        |/api/games/<game:game>/decks/|Handles the collection of deckItems|GET, POST|Yes|
+|CardItem              |/api/decks/<deck:deck>/cards/<card:card>/|Single Card item. Get function returns the deck, value of the card, and the boolean if the card is still in deck.|GET|Yes|
+|CardCollection        |/api/decks/<deck:deck>/cards/|Resource for handling the creation of the cards in the deck.|GET, POST|Yes|
+|CardHandler           |/api/decks/<deck:deck>/cards/<card:card>/handler/|Resource for handling the deck. Put request marks the given card as drawn.|PUT|Yes|
 
 ---
 
