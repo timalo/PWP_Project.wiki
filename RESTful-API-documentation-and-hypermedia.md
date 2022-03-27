@@ -56,6 +56,9 @@ Include a state diagram of your application, in which each resource is a state. 
 
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
 
+
+![Diagram](https://github.com/timalo/PWP_Project/raw/main/state_diagram_pwp.drawio.png)
+
 </bloquote>
 
 </details>
